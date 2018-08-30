@@ -1,0 +1,1 @@
+This document provides the technical specification of MongoDB.
