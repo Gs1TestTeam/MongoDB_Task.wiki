@@ -1,0 +1,1 @@
+GS1 Canada® is a registered trademark of GS1 Canada. Copyright © GS1 Canada 2018.
