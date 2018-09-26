@@ -1,7 +1,6 @@
 # How MongoDB stores data on-disk?
 
 ## How SQL Server stores file ?
-<hr/>
 
 - A record, also known as a row, is the       smallest storage structure in a SQL         Server data file.
   
@@ -16,7 +15,6 @@
     ![Page](https://github.com/Gs1TestTeam/MongoDB_Task/blob/master/images/how2.PNG)
 
 ## How MongoDB Stores Data on-disk?
-<hr/>
 
 - MongoDB is a document-oriented database. 
   
