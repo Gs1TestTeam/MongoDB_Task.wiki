@@ -17,6 +17,7 @@
 
 ## How MongoDB Stores Data on-disk?
 <hr/>
+
 - MongoDB is a document-oriented database. 
   
 - Instead of storing your data in tables      made out of individual rows, like a         relational database does, it stores your    data in collections made out of             individual documents.
